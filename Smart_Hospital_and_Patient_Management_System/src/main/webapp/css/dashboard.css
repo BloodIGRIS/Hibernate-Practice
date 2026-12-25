@@ -1,0 +1,293 @@
+/* ==========================================================================
+   OneVistaCare (OVC)
+   Dashboard, reports and shared data-display components
+   (loaded on every signed-in page after components.css)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Stat cards — equal KPI plates so figures read side by side
+   -------------------------------------------------------------------------- */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.stats-grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.stats-grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.stat-card {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    min-width: 0;
+    padding: 18px 18px 17px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow .18s ease, transform .18s ease, border-color .18s ease;
+}
+
+.stat-card:hover {
+    border-color: var(--line-strong);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+}
+
+.stat-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+}
+
+.stat-label {
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0;
+    color: var(--muted);
+}
+
+.stat-value {
+    font-family: var(--font-display);
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -.025em;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.stat-sub {
+    font-size: 12px;
+    line-height: 1.4;
+    color: var(--muted);
+}
+
+.stat-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex: 0 0 auto;
+    border-radius: 12px;
+}
+
+.stat-icon svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.stat-icon.tone-pine {
+    background: var(--pine-50);
+    color: var(--pine-700);
+}
+
+.stat-icon.tone-info {
+    background: var(--info-bg);
+    color: var(--info);
+}
+
+.stat-icon.tone-amber {
+    background: var(--amber-bg);
+    color: var(--amber);
+}
+
+.stat-icon.tone-green {
+    background: var(--green-bg);
+    color: var(--green);
+}
+
+.stat-icon.tone-red {
+    background: var(--red-bg);
+    color: var(--red);
+}
+
+/* --------------------------------------------------------------------------
+   Quick actions strip — four ways into the day's work
+   -------------------------------------------------------------------------- */
+
+.quick-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.quick-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 15.5px;
+    font-weight: 600;
+    letter-spacing: -.01em;
+    line-height: 1.3;
+    color: var(--ink);
+}
+
+.quick-title::before {
+    content: "";
+    width: 3px;
+    height: 14px;
+    flex: 0 0 auto;
+    border-radius: 2px;
+    background: var(--vermilion-600);
+}
+
+.quick-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.quick-action {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    padding: 13px 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    color: var(--ink);
+    transition: border-color .16s ease, box-shadow .16s ease, transform .16s ease;
+}
+
+.quick-action:hover {
+    border-color: #b9d3c6;
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+    color: var(--ink);
+}
+
+.quick-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex: 0 0 auto;
+    border-radius: 10px;
+    background: var(--pine-50);
+    color: var(--pine-700);
+}
+
+.quick-icon svg {
+    width: 19px;
+    height: 19px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.quick-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    flex: 1;
+    min-width: 0;
+}
+
+.quick-text strong {
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--ink);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.quick-text small {
+    font-size: 11.5px;
+    line-height: 1.4;
+    color: var(--muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.quick-arrow {
+    width: 16px;
+    height: 16px;
+    flex: 0 0 auto;
+    fill: none;
+    stroke: var(--faint);
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: stroke .16s ease, transform .16s ease;
+}
+
+.quick-action:hover .quick-arrow {
+    stroke: var(--pine-700);
+    transform: translateX(2px);
+}
+
+/* --------------------------------------------------------------------------
+   Charts
+   -------------------------------------------------------------------------- */
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.chart-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.chart-card .card-head {
+    padding-bottom: 8px;
+    border-bottom: 0;
+}
+
+.chart-box {
+    position: relative;
+    flex: 1;
+    height: 264px;
+    min-height: 264px;
+    padding: 0 14px 14px;
+}
+
+.chart-box canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.chart-box-doughnut {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --------------------------------------------------------------------------
+   Two-column content grids
+   -------------------------------------------------------------------------- */
+
+.split-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    align-items: start;
+}

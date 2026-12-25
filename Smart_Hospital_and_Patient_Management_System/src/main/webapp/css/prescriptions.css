@@ -1,0 +1,53 @@
+/* ==========================================================================
+   OneVistaCare (OVC)
+   Prescription stylesheet
+   Editable medicine rows on the prescription form
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Prescription medicine rows
+   -------------------------------------------------------------------------- */
+
+.med-table {
+    min-width: 860px;
+}
+
+.med-table th {
+    padding: 9px 6px;
+}
+
+.med-table td {
+    padding: 8px 6px;
+    vertical-align: top;
+}
+
+.med-table th:first-child,
+.med-table td:first-child {
+    padding-left: 20px;
+}
+
+.med-table th:last-child,
+.med-table td:last-child {
+    width: 48px;
+    padding-right: 20px;
+}
+
+.med-table input {
+    min-height: 34px;
+    padding: 6px 9px;
+    font-size: 13px;
+}
+
+.row-remove {
+    text-align: center;
+}
+
+.row-remove .btn {
+    padding: 5px 7px;
+    color: var(--red);
+}
+
+.row-remove .btn:hover {
+    background: var(--red-bg);
+    color: #8c2117;
+}

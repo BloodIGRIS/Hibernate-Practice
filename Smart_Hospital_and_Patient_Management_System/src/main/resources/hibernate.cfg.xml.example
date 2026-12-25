@@ -1,0 +1,43 @@
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<!--
+    Template for local database configuration.
+
+    1. Copy this file to src/main/resources/hibernate.cfg.xml
+    2. Set your MySQL username and password below.
+
+    hibernate.cfg.xml is listed in .gitignore so local credentials are never
+    committed. The database (smarthospital) is created automatically on first
+    run; tables are created/updated by Hibernate and demo data is seeded when
+    the users table is empty.
+-->
+<hibernate-configuration>
+    <session-factory>
+        <!-- MySQL connection -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/smarthospital?createDatabaseIfNotExist=true&amp;useSSL=false&amp;allowPublicKeyRetrieval=true&amp;serverTimezone=UTC</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">YOUR_MYSQL_PASSWORD</property>
+
+        <!-- Hibernate settings -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
+        <property name="hibernate.show_sql">false</property>
+        <property name="hibernate.format_sql">true</property>
+        <property name="hibernate.connection.autocommit">false</property>
+
+        <!-- Entity mappings -->
+        <mapping class="com.smarthospital.entity.User"/>
+        <mapping class="com.smarthospital.entity.Patient"/>
+        <mapping class="com.smarthospital.entity.PatientMedicalRecord"/>
+        <mapping class="com.smarthospital.entity.Doctor"/>
+        <mapping class="com.smarthospital.entity.Department"/>
+        <mapping class="com.smarthospital.entity.Specialization"/>
+        <mapping class="com.smarthospital.entity.Appointment"/>
+        <mapping class="com.smarthospital.entity.Prescription"/>
+        <mapping class="com.smarthospital.entity.PrescriptionItem"/>
+        <mapping class="com.smarthospital.entity.Invoice"/>
+        <mapping class="com.smarthospital.entity.Payment"/>
+    </session-factory>
+</hibernate-configuration>
