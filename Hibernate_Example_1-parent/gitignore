@@ -1,0 +1,30 @@
+# idea ignore
+.idea/
+*.iml
+*/*.iml
+
+# eclipse ignore
+.project
+.classpath
+/.settings
+target
+*/.gitigore
+*/.project
+*/.classpath
+*/.settings
+*/target
+
+# mvn ignore
+pom.xml.versionsBackup
+*/pom.xml.versionsBackup
+
+Hibernate_Example_1-api/src
+Hibernate_Example_1-api-test/src/main
+Hibernate_Example_1-api-test/src/test/data
+Hibernate_Example_1-api-test/src/test/java
+Hibernate_Example_1-api-test/src/test/resources/testng.xml
+Hibernate_Example_1-base/src
+Hibernate_Example_1-bundle/src
+Hibernate_Example_1-bundle-mock/src
+
+

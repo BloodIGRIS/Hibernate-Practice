@@ -1,0 +1,26 @@
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>  <!-- org.h2.Driver -->
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/hibernate_search_demo</property> <!-- jdbc:h2:mem:testdb -->
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">P@rth2004</property>
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQL8Dialect</property>  <!-- org.hibernate.dialect.H2Dialect -->
+        <property name="hibernate.hbm2ddl.auto">create</property>
+        <property name="show_sql">true</property>
+
+        <!-- Hibernate Search (Lucene) -->
+        <property name="hibernate.search.backend.directory.type">local-heap</property>
+        <property name="hibernate.search.enabled">true</property>
+        
+        <!-- <property name="hibernate.search.backend.type">elasticsearch</property>
+		<property name="hibernate.search.backend.hosts">http://localhost:9200</property>
+		<property name="hibernate.search.backend.protocol">http</property> -->
+        
+
+        <mapping class="com.example.Hibernate_Search_Demo.Book"/>
+    </session-factory>
+</hibernate-configuration>

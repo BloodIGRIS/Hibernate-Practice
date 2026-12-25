@@ -1,0 +1,30 @@
+<!DOCTYPE hibernate-configuration PUBLIC
+       "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+       "http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+
+    <session-factory>
+
+        <!-- Database Connection Settings -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/hibernate_loading_associatios</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">P@rth2004</property>
+
+        <!-- Hibernate Properties -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQL8Dialect</property>
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- Mapping Classes -->
+        <mapping class="com.example.Hibernate_Loading_Associations.Employee"/>
+        <mapping class="com.example.Hibernate_Loading_Associations.Passport"/>
+        <mapping class="com.example.Hibernate_Loading_Associations.Project"/>
+        <mapping class="com.example.Hibernate_Loading_Associations.Student"/>
+        <mapping class="com.example.Hibernate_Loading_Associations.Course"/>
+
+    </session-factory>
+
+</hibernate-configuration>

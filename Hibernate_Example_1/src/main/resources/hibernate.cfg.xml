@@ -1,0 +1,20 @@
+<!DOCTYPE hibernate-configuration PUBLIC
+"-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+<session-factory>
+<!-- JDBC Database connection settings -->
+<property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+<property name="hibernate.connection.url">jdbc:mysql://localhost:3306/hibernate_parth</property>
+<property name="hibernate.connection.username">root</property>
+<!-- Change as per your setup -->
+<property name="hibernate.connection.password">P@rth2004</property> <!-- Replace with your MySQL password -->
+<!-- Hibernate settings -->
+<property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+<property name="hibernate.show_sql">true</property>
+<property name="hibernate.hbm2ddl.auto">update</property>
+<!-- Specify annotated class -->
+<mapping
+class="com.example1.parth.Hibernate_Example_1.Student" />
+</session-factory>
+</hibernate-configuration>

@@ -1,0 +1,15 @@
+<ehcache>
+    <defaultCache
+        maxElementsInMemory="100"
+        eternal="false"
+        timeToIdleSeconds="300"
+        timeToLiveSeconds="600"
+        overflowToDisk="true" />
+
+    <cache name="com.example.Employee"
+        maxElementsInMemory="50"
+        eternal="false"
+        timeToIdleSeconds="300"
+        timeToLiveSeconds="600"
+        overflowToDisk="true" />
+</ehcache>
